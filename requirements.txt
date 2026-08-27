@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+scikit-learn
+tensorflow==2.10.0
+matplotlib
+h5py
+statsmodels
+joblib
